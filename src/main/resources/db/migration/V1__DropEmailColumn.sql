@@ -1,0 +1,1 @@
+ALTER TABLE otp_table DROP COLUMN email;
